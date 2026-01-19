@@ -34,6 +34,7 @@ public class ControladorPrincipal {
 	
 	@FXML
 	public void abrirLogin(ActionEvent event) {
+		System.out.println("Abriendo login...");
 		login.setOnAction(e -> {
 		try {
 			FXMLLoader loader = new FXMLLoader(getClass().getResource("loginn.fxml"));
